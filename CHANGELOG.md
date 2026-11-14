@@ -6,6 +6,17 @@ This is an updated version of [Pals Drop Dog Coins](https://steamcommunity.com/s
 by **KoZ**. His original mod is still available and still works on its own. Thank you
 to him for the base work.
 
+## [1.2] - 2026-11-11
+
+Works on servers now.
+
+- Added the server install rule to `Info.json`. Without it the mod only installed on
+  the player's own side, so the server kept using vanilla drop rates and no Dog Coins
+  appeared, however many bosses you killed.
+- No drop rates, items or quantities changed. The data files are identical to 1.1,
+  this release only changes where the mod gets installed.
+- Thanks to IQN/A and Bunnytoppop for reporting it.
+
 ## [1.1] - 2026-10-10
 
 Comments only. No drop rates, items or quantities changed, so nothing about how the
