@@ -6,6 +6,17 @@ This is an updated version of [Pals Drop Dog Coins](https://steamcommunity.com/s
 by **KoZ**. His original mod is still available and still works on its own. Thank you
 to him for the base work.
 
+## [1.3] - 2026-12-25
+
+Updated for Palworld 1.1 (Side by Side).
+
+- Added Chikipi (Gold), the golden Chikipi that arrived with Palworld 1.1, and its
+  Alpha. Both now drop Dog Coins like every other Pal.
+- Removed Astralym. Palworld 1.1 removed its drop row from the game, so the two
+  rows that used to cover it are gone and nothing is recreated in their place.
+- Row totals are unchanged at 644. No drop rates or quantities changed for any
+  other Pal.
+
 ## [1.2] - 2026-11-11
 
 Works on servers now.

@@ -2209,8 +2209,20 @@
             "min10": 1,
             "Max10": 3
         },
-        // Astralym
-        "WorldTreeDragon000": {
+
+        // ---------------------------------------------------------------------------
+        // Added in 1.3
+        // ---------------------------------------------------------------------------
+        // Palworld 1.1 (Side by Side) on 2026-12-15 added Chikipi (Gold) and its
+        // Alpha. Same slot 10 treatment as the rows above.
+        //
+        // Astralym (WorldTreeDragon) used to sit here. Palworld 1.1 removed its drop
+        // row from the game, so the row is gone rather than recreated on top of a
+        // table the game no longer has it in.
+        // ---------------------------------------------------------------------------
+
+        // Chikipi (Gold)
+        "ChickenPal_Gold000": {
             "ItemId10": "DogCoin",
             "Rate10": 20.0,
             "min10": 1,

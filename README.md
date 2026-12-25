@@ -60,9 +60,9 @@ Subscribe on Steam Workshop [Pals Drop Dog Coins [Palworld 1.0.5]](https://steam
 Each row writes DogCoin into drop **Slot 10**:
 
 ```jsonc
-"WorldTreeDragon000": {
+"ChickenPal_Gold000": {
     "ItemId10": "DogCoin",
-    "Rate10": 100.0,
+    "Rate10": 20.0,
     "min10": 1,
     "Max10": 3
 }
@@ -73,5 +73,12 @@ available slots, so nothing that already drops is overwritten.
 
 **Any other mod that modifies Slot 10 for a Pal's Item Drops will likely cause issues, please be aware**
 
-Rows added by this mod have a `// Display Name (InternalID)` comment so you
-can identify any row without leaving the file.
+Every row has its display name in a `//` comment above it, so you can identify any
+Pal without leaving the file.
+
+The mod is kept up to date with new Pals as Palworld updates. Palworld 1.1 added
+Chikipi (Gold) and its Alpha, and both are covered.
+
+**If you edit the files to change the values yourself,** the game replaces them with
+the Workshop copy whenever the mod is redeployed (such as after a game update). Keep
+your own copy of any customised values.
